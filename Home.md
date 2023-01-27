@@ -12,7 +12,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![An image of a plane. ] (https://github.com/DaveCzako/UdemyTraining/blob/main/48422-94473-qantas-plane-xl.jpg)
+![An image of a plane. ](https://github.com/DaveCzako/UdemyTraining/blob/main/48422-94473-qantas-plane-xl.jpg)
 
 
 ## Heading 2
